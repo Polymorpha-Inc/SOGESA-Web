@@ -1,0 +1,7 @@
+# Internal files: kept in the repo, not served on the website
+BRIEF.md
+README.md
+content/
+_build/
+_qa/
+assets/svg/_preview.png
