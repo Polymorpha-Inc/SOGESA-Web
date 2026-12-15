@@ -1,0 +1,10 @@
+# QA screenshots (regenerated on each review)
+_qa/
+# Secrets and local config
+.env
+.env.*
+.vercel/
+# Installed packages / build output
+node_modules/
+*.zip
+.DS_Store
