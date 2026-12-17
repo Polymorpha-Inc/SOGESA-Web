@@ -65,6 +65,7 @@ body {
 }
 @supports (overflow: clip) { body { overflow-x: clip; } }
 img, svg { display: block; max-width: 100%; }
+picture { display: contents; } /* <picture> wrappers do not change the layout of their <img> */
 img { height: auto; }
 a { color: inherit; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
